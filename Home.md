@@ -1,2 +1,9 @@
-Welcome to the vanillajs-challenge wiki!
-![image](https://github.com/onblana/vanillajs-challenge/assets/51261847/8a1b89c6-d6d1-4afb-bbae-3eedbf7c1f5e)
+![임시썸네일1](https://github.com/onblana/vanillajs-challenge/assets/51261847/ef77fe8d-6805-4096-ad4b-dfa627083e7c)
+![임시썸네일2](https://github.com/onblana/vanillajs-challenge/assets/51261847/f3598738-5b91-42d2-8b68-3ed5ebfe84d2)
+![임시썸네일3](https://github.com/onblana/vanillajs-challenge/assets/51261847/4e0662f9-1c84-4db6-9375-83271f1e7f7d)
+![임시썸네일4](https://github.com/onblana/vanillajs-challenge/assets/51261847/8c201bb8-a687-493c-8f97-0653e27befa9)
+![임시썸네일5](https://github.com/onblana/vanillajs-challenge/assets/51261847/9a1bed8d-0aca-4c36-b065-919d491d646a)
+![임시썸네일6](https://github.com/onblana/vanillajs-challenge/assets/51261847/768fd74c-415e-412f-a0b1-cf808b36e07c)
+![임시썸네일7](https://github.com/onblana/vanillajs-challenge/assets/51261847/58c20250-660c-4a0d-9e25-445b8412f68c)
+![임시썸네일8](https://github.com/onblana/vanillajs-challenge/assets/51261847/1058aee7-cc55-4e91-aff7-982cce486078)
+![임시썸네일9](https://github.com/onblana/vanillajs-challenge/assets/51261847/7674844f-1941-45dc-8786-cb3ba66f15df)
